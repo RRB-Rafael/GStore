@@ -1,0 +1,4 @@
+git config --global user.name RRB-Rafael
+git config --global user.email rafael.bastos9928@gmail.com
+
+dotnet new webapi -o GStore.API --use-controllers
